@@ -32,23 +32,55 @@ Visualisations were created with **ggplot2** to illustrate salary distributions,
 - **Departmental variation:** ANOVA identified significant differences in mean salary across departments.  Post‑hoc analysis highlighted departments with higher average pay and others lagging behind.  Satisfaction scores similarly varied, with some departments reporting notably higher satisfaction.
 - **Recommendations:** Based on findings, organisations should focus on departments with lower satisfaction and pay to improve retention.  Transparent pay structures and targeted professional development may help reduce disparities.
 
+## Visualisations
+
+The key visualisations from the Employee Pay and Satisfaction analysis are summarised below. Each plot is stored in this repository and helps illustrate important patterns:
+
+- **Age distribution:** A histogram shows employee ages are broadly distributed between the early 20s and 60s, with a mean around 36.9 years and a peak in the 30s and early 40s. This highlights a workforce largely in mid‑career.
+
+  ![Age distribution](employee_vis-000.png)
+
+- **Monthly income distribution:** This histogram displays a positively skewed distribution of monthly income, with most employees earning below the mean (£3,251) and a median income around £2,459, indicating a few high earners drive up the average.
+
+  ![Monthly income distribution](employee_vis-001.png)
+
+- **Commute distance distribution:** The commuting distances histogram reveals most employees travel less than 10 units, with an average of about 9.2 and median 7, suggesting relatively short commutes for the majority.
+
+  ![Commute distances](employee_vis-002.png)
+
+- **Education levels:** A bar chart summarises employee education levels, showing A level or equivalent is the most common qualification (38.9%), followed by higher education degrees (27.1%) and GCSEs (19.2%).
+
+  ![Education levels](employee_vis-003.png)
+
+- **Income versus age:** A scatter plot with a LOESS smoothing line depicts the relationship between age and monthly income. A moderate positive correlation (Pearson’s r ≈ 0.5) indicates that income tends to increase with age, though there is considerable variability.
+
+  ![Income vs age](employee_vis-004.png)
+
+- **Income by sex:** Box plots comparing monthly income by sex demonstrate substantial overlap in distributions, supporting the finding from t‑tests that there is no statistically significant gender pay gap when controlling for department and role.
+
+  ![Income by sex](employee_vis-005.png)
+
+- **Income by education:** Violin plots illustrate the distribution of income across education levels, showing that higher education is associated with higher and more variable income; post‑hoc tests confirm significant salary differences between certain groups.
+
+  ![Income by education](employee_vis-006.png)
+
+These visualisations complement the statistical analyses and provide recruiters with an intuitive understanding of the data's structure and key findings.
+
+
 ## Repository Structure
 
 ```
-employee‑pay‑satisfaction‑analysis/
-├── README.md      # Project overview and results
-├── LICENSE        # MIT Licence
-├── data/          # Placeholder for (anonymised) dataset or synthetic example
-├── src/           # R scripts and RMarkdown notebooks for analysis and visualisations
-├── plots/         # Generated figures (PDF/PNG) created by the R scripts
-└── reports/       # Project report summarising methods and conclusions
-```
-
-- The `src` folder contains R scripts and notebooks performing correlation tests, t‑tests, ANOVA and visualisations.
-- The `plots` folder holds images illustrating salary distributions and satisfaction comparisons by gender and department.
-- The `reports` directory may include a PDF or Word document detailing the analysis and recommendations.
-
-## Usage
+employee-pay-satisfaction-analysis/
+├── README.md                                 # Project overview and results
+├── LICENSE                                   # MIT Licence
+├── DataVisualisationAssign1_single_scored56_60.pdf   # Project report with analysis and discussion
+├── employee_vis-000.png – employee_vis-006.png        # Visualisation figures exported from the report
+├── src/                                      # R scripts and RMarkdown notebooks for analysis (if included)
+ scripts and notebooks performing correlation tests, t‑tests, ANOVA and visualisations.
+- The `plots` folder holds images illustrating salary distributions and satisfaction comparisons by gender and de- The `src/` folder (if included) contains R scripts and RMarkdown notebooks used for the statistical analyses and visualisations.
+- The visualisation images (`employee_vis-000.png` – `employee_vis-006.png`) are stored in the repository root and illustrate age distribution, income distribution, commute distances, education levels, income versus age, and income comparisons by sex and education.
+- The project report is provided as `DataVisualisationAssign1_single_scored56_60.pdf` in the repository root and summarises methods, results and recommendations.
+ Usage
 
 To reproduce or extend the analysis:
 
