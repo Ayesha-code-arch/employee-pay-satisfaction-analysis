@@ -73,7 +73,7 @@ These visualisations complement the statistical analyses and provide recruiters 
 employee-pay-satisfaction-analysis/
 ├── README.md                                 # Project overview and results
 ├── LICENSE                                   # MIT Licence
-├── DataVisualisationAssign1_single_scored56_60.pdf   # Project report with analysis and discussion
+├── DataVisualisationAssign1_single_scored56_60_sanitized.zip  # Sanitised report without personal details
 ├── employee_vis-000.png – employee_vis-006.png        # Visualisation figures exported from the report
 ├── src/                                      # R scripts and RMarkdown notebooks for analysis (if included)
  scripts and notebooks performing correlation tests, t‑tests, ANOVA and visualisations.
